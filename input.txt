@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    int a = 10, b = 20;
+    float avg;
+    if (a < b) {
+        avg = (a + b) / 2;
+    } else {
+        avg = a;
+    }
+    return 0;
+}
